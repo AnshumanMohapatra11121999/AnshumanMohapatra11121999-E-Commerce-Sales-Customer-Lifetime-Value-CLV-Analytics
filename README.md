@@ -1,6 +1,6 @@
 # E-Commerce Sales & Customer Lifetime Value (CLV) Relational Database Analytics
 
-> **Professional Data Analyst Portfolio Project** | Relational Database Modeling, Business Analytics & Customer Retention Cohorts.
+>* | Relational Database Modeling, Business Analytics & Customer Retention Cohorts.
 
 ---
 
@@ -107,4 +107,4 @@ erDiagram
 *   **Interactive Streamlit Dashboard:** Build an interactive customer demographic and seller metric dashboard to present results to regional operations managers.
 
 ---
-*Project curated and presented for Data Analyst and Analytics Engineering portfolio showcase.*
+
