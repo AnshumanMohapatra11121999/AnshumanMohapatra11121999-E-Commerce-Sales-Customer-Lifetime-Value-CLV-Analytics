@@ -1,6 +1,6 @@
 # E-Commerce Sales & Customer Lifetime Value (CLV) Relational Database Analytics
 
->| Relational Database Modeling, Business Analytics & Customer Retention Cohorts.
+>| Relational Database Modeling, Business Analytics & Customer Retention Analysiss.
 
 ---
 
